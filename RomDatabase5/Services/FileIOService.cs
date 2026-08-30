@@ -7,6 +7,7 @@ namespace RomDatabase5.Services
 {
     /// <summary>
     /// Service for handling file and directory I/O operations.
+    /// Provides centralized access to file system operations with consistent error handling.
     /// </summary>
     public class FileIOService
     {
